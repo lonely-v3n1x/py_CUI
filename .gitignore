@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+build/
+dist/
+*.egg
+pip-log.txt
+.venv/
+venv/
+
+# Cython / build artifacts
+src/cui/_cui.c
+src/cui/*.so
+src/cui/*.pyd
+src/cui/__pycache__/
+
+# Test / docs / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+site/
+docs/site/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp

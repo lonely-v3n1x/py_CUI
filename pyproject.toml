@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cui-py"
+dynamic = ["version"]
+description = "Python bindings for CUI, an immediate-mode native UI library"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = [
+    "LICENSE",
+    "src/cui/vendor/LICENSE",
+    "src/cui/vendor/LICENSE-*.txt",
+    "src/cui/vendor/THIRD_PARTY.md",
+]
+authors = [{ name = "Yussif Sare", email = "karimyussif63@gmail.com" }]
+keywords = ["gui", "ui", "immediate-mode", "cui", "cython", "native", "desktop"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C",
+    "Programming Language :: Cython",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Software Development :: User Interfaces",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+dev = [
+    "Cython>=3.0",
+    "pytest>=8",
+    "ruff>=0.6",
+    "mypy>=1.11",
+    "mkdocs-material>=9",
+    "mkdocstrings[python]>=0.25",
+]
+
+[project.urls]
+Homepage = "https://github.com/lonely-v3n1x/py_CUI"
+Repository = "https://github.com/lonely-v3n1x/py_CUI"
+Documentation = "https://github.com/lonely-v3n1x/py_CUI/blob/main/README.md"
+"Upstream C library" = "https://github.com/yappologistic/CUI"
+Issues = "https://github.com/lonely-v3n1x/py_CUI/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+zip-safe = false
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cui = [
+    "py.typed",
+    "_cui.pyi",
+    "vendor/LICENSE",
+    "vendor/LICENSE-*.txt",
+    "vendor/THIRD_PARTY.md",
+]
+
+[tool.setuptools.dynamic]
+version = { attr = "cui._version.__version__" }
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "C4", "PT"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+"docs/*" = ["E501"]

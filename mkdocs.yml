@@ -1,0 +1,66 @@
+site_name: cui-py
+site_description: Python bindings for the CUI immediate-mode UI library
+site_url: https://lonely-v3n1x.github.io/py_CUI/
+repo_url: https://github.com/lonely-v3n1x/py_CUI
+repo_name: lonely-v3n1x/py_CUI
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: violet
+      accent: violet
+    - scheme: slate
+      primary: violet
+      accent: amber
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - API Reference:
+      - App: api/app.md
+      - UI: api/ui.md
+      - Containers: api/containers.md
+      - Inputs: api/inputs.md
+      - Selection: api/selection.md
+      - Feedback: api/feedback.md
+      - Menus & Dialogs: api/menu_dialog.md
+      - Constants: api/constants.md
+  - Examples: examples.md
+  - Changelog: changelog.md
+  - Contributing: contributing.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            show_source: false
+            show_root_heading: true
+            show_root_toc_entry: false
+            merge_init_into_class: true
+            members_order: source

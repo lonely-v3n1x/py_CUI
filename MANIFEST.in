@@ -1,0 +1,7 @@
+include LICENSE README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include pyproject.toml setup.py
+include src/cui/_cui.pyx src/cui/_cui.pxd src/cui/_cui.pyi src/cui/_cui_impl.c src/cui/py.typed
+recursive-include src/cui/vendor *
+recursive-include tests *.py
+recursive-include examples *.py
+global-exclude __pycache__ *.py[cod] *.so
