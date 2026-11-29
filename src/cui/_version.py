@@ -5,7 +5,7 @@ backend can read it without importing the package.
 """
 
 #: Version of the cui-py Python distribution.
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 #: Version of the bundled CUI C header (src/cui/vendor/cui_single.h).
 CUI_VERSION = "1.3.1"

@@ -1,5 +1,10 @@
 # Examples
 
+Runnable full-app examples live in the repository's `examples/` directory:
+
+- `python examples/hello.py` — minimal starter app
+- `python examples/showcase.py` (or `--theme dark`) — full widget showcase (split view, tabs, cards, buttons, chips, sliders, form inputs, icon browser, alerts, toasts, and modal dialog)
+
 ## Hello World
 
 ```python

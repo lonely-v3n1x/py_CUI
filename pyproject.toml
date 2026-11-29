@@ -84,3 +84,20 @@ select = ["E", "F", "I", "N", "UP", "B", "SIM", "C4", "PT"]
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["E501"]
 "docs/*" = ["E501"]
+
+[tool.cibuildwheel]
+build = "cp310-* cp311-* cp312-* cp313-* cp314-*"
+skip = "*-musllinux_* *-win32 pp*"
+test-requires = ["pytest>=8"]
+test-command = "pytest {project}/tests/test_import.py -v"
+
+[tool.cibuildwheel.linux]
+archs = ["x86_64"]
+before-all = "yum install -y libX11-devel || dnf install -y libX11-devel || (apt-get update && apt-get install -y libx11-dev)"
+
+[tool.cibuildwheel.macos]
+archs = ["universal2"]
+environment = { MACOSX_DEPLOYMENT_TARGET = "11.0" }
+
+[tool.cibuildwheel.windows]
+archs = ["AMD64"]

@@ -4,6 +4,20 @@ All notable changes to the cui-py wrapper will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.1] - 2026-11-29
+
+### Added
+
+- **Widget showcase**: Added `examples/showcase.py` demonstrating split panes, tabs, cards, buttons, chips, sliders, range slider, rating, form inputs, icon browser, alerts, toasts, and modal dialogs in both light and dark themes.
+- **Hosted documentation**: Expanded complete API reference (`docs/api/app.md`, `docs/api/ui.md`, `docs/api/text_buttons.md`, and full 168-icon catalog in `docs/api/constants.md`) with automated GitHub Pages deployment (`.github/workflows/docs.yml`).
+- **Prebuilt wheel release pipeline**: Added `cibuildwheel` workflow (`.github/workflows/release.yml`) to build and attach Linux (`manylinux`), macOS (`universal2`), and Windows (`win_amd64`) wheels + sdist to GitHub Releases (with optional PyPI Trusted Publishing).
+
+### Fixed
+
+- **macOS build**: Moved CUI's macOS implementation into `src/cui/_cui_impl.m` with `_DARWIN_C_SOURCE` so Clang compiles Cocoa with ARC regardless of flag ordering.
+- **Windows MSVC build**: Defined `WIN32_LEAN_AND_MEAN` before `cui_single.h` to avoid `<rpcndr.h>` `small` macro collisions and linked `advapi32` for registry APIs.
+- **Python compatibility & CI**: Aligned `requires-python` and CI matrix to Python `3.10`–`3.14`, fixed Ruff lint warnings, and fixed `ui.alert()` return-value documentation.
+
 ## [1.0.0] - 2026-11-15
 
 ### Added

@@ -29,12 +29,12 @@ Tones: `TONE_NEUTRAL`, `TONE_INFO`, `TONE_SUCCESS`, `TONE_WARNING`, `TONE_DANGER
 
 ## Alert
 
-Inline alert banner (returns `True` on the frame its dismiss button is clicked):
+Inline alert banner (returns `True` while visible, or `False` once dismissed by the user):
 
 ```python
-if ui.alert("Notice", "Changes have not been saved", tone=cui.TONE_WARNING):
-    # user dismissed the alert
-    dismiss_notice()
+if not ui.alert("Notice", "Changes have not been saved", tone=cui.TONE_WARNING):
+    # alert has been dismissed
+    on_dismissed()
 ```
 
 ## Progress bar

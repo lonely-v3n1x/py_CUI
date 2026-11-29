@@ -7,7 +7,12 @@
 
 Python bindings (`import cui`) for [CUI](https://github.com/yappologistic/CUI), an immediate-mode native UI library written in C.
 
-![cui-py Hello Example](docs/assets/hello-preview.png)
+<table>
+  <tr>
+    <td><img src="docs/assets/showcase-light.png" alt="cui-py Showcase (Light Theme)" /></td>
+    <td><img src="docs/assets/showcase-dark.png" alt="cui-py Showcase (Dark Theme)" /></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -49,6 +54,8 @@ sudo apt install libx11-dev
 sudo dnf install libX11-devel
 ```
 
+Prebuilt wheels for Linux, macOS (Universal2), and Windows are attached to every [GitHub Release](https://github.com/lonely-v3n1x/py_CUI/releases).
+
 Install directly from GitHub:
 
 ```bash
@@ -78,10 +85,12 @@ On headless Linux (no `$DISPLAY`), run tests under Xvfb:
 xvfb-run -a python -m pytest tests/ -v
 ```
 
-Run the example app:
+Run the example apps:
 
 ```bash
 python examples/hello.py
+python examples/showcase.py           # light theme
+python examples/showcase.py --theme dark
 ```
 
 ## API Overview

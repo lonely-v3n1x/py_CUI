@@ -2,7 +2,9 @@
 
 Python bindings (`import cui`) for [CUI](https://github.com/yappologistic/CUI), an immediate-mode native UI library.
 
-![cui-py Hello Example](assets/hello-preview.png)
+![cui-py Showcase Light](assets/showcase-light.png)
+
+![cui-py Showcase Dark](assets/showcase-dark.png)
 
 ## What is immediate mode?
 
@@ -43,11 +45,11 @@ app = cui.App("My app", 800, 600)
 app.run(frame)
 ```
 
-## Running the demo
+## Running the demos
 
 ```bash
-cd examples
-python hello.py
+python examples/hello.py
+python examples/showcase.py --theme dark
 ```
 
 ## Next steps
