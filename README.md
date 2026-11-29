@@ -1,7 +1,7 @@
 # cui-py
 
 [![CI](https://github.com/lonely-v3n1x/py_CUI/actions/workflows/ci.yml/badge.svg)](https://github.com/lonely-v3n1x/py_CUI/actions/workflows/ci.yml)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Python bindings (`import cui`) for [CUI](https://github.com/yappologistic/CUI), an immediate-mode native UI library written in C.
@@ -34,7 +34,7 @@ app.run(frame)
 ## Installation
 
 **Requirements:**
-- Python 3.9+
+- Python 3.10+
 - A C compiler (GCC/Clang on Linux, Xcode Command Line Tools on macOS, MSVC or MinGW on Windows)
 - On Linux, X11 development headers (`libx11-dev` / `libX11-devel`)
 

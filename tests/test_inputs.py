@@ -4,8 +4,6 @@ from __future__ import annotations
 
 import pytest
 
-import cui
-
 
 def test_text_input_basic(app):
     state = {"text": "hello"}

@@ -15,7 +15,7 @@ def test_version():
 def test_icon_table():
     assert "check" in cui.ICONS
     assert "trash" in cui.ICONS
-    assert cui.ICON_CHECK == cui.ICONS["check"]
+    assert cui.ICONS["check"] == cui.ICON_CHECK
     assert cui.ICON_TRASH == cui.ICON_TRASH_2
     assert len(cui.ICONS) == 169
 

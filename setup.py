@@ -50,14 +50,13 @@ class BuildExt(build_ext):
 
     def build_extensions(self) -> None:
         compiler_type = self.compiler.compiler_type
+        if sys.platform == "darwin" and ".m" not in self.compiler.src_extensions:
+            self.compiler.src_extensions.append(".m")
         for ext in self.extensions:
             if sys.platform == "darwin":
-                # The Cocoa window layer is Objective-C with ARC.
-                ext.extra_compile_args = list(ext.extra_compile_args) + [
-                    "-x",
-                    "objective-c",
-                    "-fobjc-arc",
-                ]
+                # _cui_impl.m compiles as Objective-C via its .m suffix;
+                # CUI's Cocoa backend requires ARC.
+                ext.extra_compile_args = list(ext.extra_compile_args) + ["-fobjc-arc"]
             elif sys.platform == "win32":
                 if compiler_type == "msvc":
                     ext.extra_compile_args = list(ext.extra_compile_args) + ["/utf-8"]
@@ -77,9 +76,13 @@ if sys.platform == "darwin":
     for framework in ("Cocoa", "QuartzCore", "OpenGL"):
         extra_link_args += ["-framework", framework]
 
+impl_source = (
+    "src/cui/_cui_impl.m" if sys.platform == "darwin" else "src/cui/_cui_impl.c"
+)
+
 ext = Extension(
     name="cui._cui",
-    sources=["src/cui/_cui.pyx", "src/cui/_cui_impl.c"],
+    sources=["src/cui/_cui.pyx", impl_source],
     include_dirs=["src/cui/vendor"],
     depends=["src/cui/_cui.pxd", "src/cui/vendor/cui_single.h"],
     libraries=libraries(),
