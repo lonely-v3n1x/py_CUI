@@ -41,6 +41,7 @@ def libraries() -> list[str]:
             "dwmapi",
             "comdlg32",
             "ole32",
+            "advapi32",
         ]
     return []
 
