@@ -1,6 +1,7 @@
 # cui-py
 
 [![CI](https://github.com/lonely-v3n1x/py_CUI/actions/workflows/ci.yml/badge.svg)](https://github.com/lonely-v3n1x/py_CUI/actions/workflows/ci.yml)
+[![Docs](https://github.com/lonely-v3n1x/py_CUI/actions/workflows/docs.yml/badge.svg)](https://lonely-v3n1x.github.io/py_CUI/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -150,6 +151,17 @@ cui.ACCENT_BLUE, cui.ACCENT_GREEN, ...      # theme accents
 cui.THEME_LIGHT, cui.THEME_DARK
 cui.ICON_CHECK, cui.ICON_X, cui.ICON_PLUS, ...  # 168 icons (+ ICONS dict)
 ```
+
+## Documentation
+
+Full hosted documentation is available at **[lonely-v3n1x.github.io/py_CUI](https://lonely-v3n1x.github.io/py_CUI/)**, or browse the Markdown docs directly:
+
+- [Quickstart](docs/quickstart.md) & [Examples](docs/examples.md)
+- [App Reference](docs/api/app.md) & [UI Context](docs/api/ui.md)
+- [Text, Buttons & Helpers](docs/api/text_buttons.md)
+- [Containers](docs/api/containers.md), [Inputs](docs/api/inputs.md), [Selection](docs/api/selection.md)
+- [Feedback](docs/api/feedback.md), [Menus & Dialogs](docs/api/menu_dialog.md)
+- [Constants & 168 Lucide Icons](docs/api/constants.md)
 
 ## Limitations
 

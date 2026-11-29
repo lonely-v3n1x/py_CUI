@@ -50,7 +50,7 @@ dev = [
 [project.urls]
 Homepage = "https://github.com/lonely-v3n1x/py_CUI"
 Repository = "https://github.com/lonely-v3n1x/py_CUI"
-Documentation = "https://github.com/lonely-v3n1x/py_CUI/blob/main/README.md"
+Documentation = "https://lonely-v3n1x.github.io/py_CUI/"
 "Upstream C library" = "https://github.com/yappologistic/CUI"
 Issues = "https://github.com/lonely-v3n1x/py_CUI/issues"
 

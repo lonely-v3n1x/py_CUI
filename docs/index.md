@@ -52,6 +52,9 @@ python hello.py
 
 ## Next steps
 
-- [Quickstart](quickstart.md) — core concepts
-- [API Reference](api/app.md) — full API surface
+- [Quickstart](quickstart.md) — core concepts and frame loop
+- [App Reference](api/app.md) & [UI Context](api/ui.md) — window lifecycle and widget overview
+- [Text, Buttons & Helpers](api/text_buttons.md) — typography, buttons, colors, and size specs
+- [Containers](api/containers.md), [Inputs](api/inputs.md), [Selection](api/selection.md), [Feedback](api/feedback.md), [Menus & Dialogs](api/menu_dialog.md)
+- [Constants & 168 Lucide Icons](api/constants.md) — full constant and icon catalog
 - [Examples](examples.md) — runnable snippets

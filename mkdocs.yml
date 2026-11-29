@@ -13,6 +13,7 @@ theme:
     - toc.integrate
     - search.suggest
     - search.highlight
+    - content.code.copy
   palette:
     - scheme: default
       primary: violet
@@ -42,12 +43,13 @@ nav:
   - API Reference:
       - App: api/app.md
       - UI: api/ui.md
+      - Text, Buttons & Helpers: api/text_buttons.md
       - Containers: api/containers.md
       - Inputs: api/inputs.md
       - Selection: api/selection.md
       - Feedback: api/feedback.md
       - Menus & Dialogs: api/menu_dialog.md
-      - Constants: api/constants.md
+      - Constants & Icons: api/constants.md
   - Examples: examples.md
   - Changelog: changelog.md
   - Contributing: contributing.md
